@@ -1,0 +1,21 @@
+{
+  "name": "premat-interior-studio",
+  "version": "3.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "check": "node --check src/main.js",
+    "start:static": "python3 server.py",
+    "test": "node tests/smoke.mjs"
+  },
+  "dependencies": {
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "vite": "^6.0.5"
+  },
+  "description": "PreMat 3D interior design studio with procedural furniture, multi-mode viewport and high-resolution exports"
+}
